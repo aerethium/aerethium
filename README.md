@@ -2,7 +2,7 @@
   <a href="https://discord.com/users/1260317666841858144" target="_blank">
     <img src="https://img.shields.io/badge/DISCORD-101010?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" />
   </a>
-  <a href="https://www.instagram.com/aerethium" target="_blank">
+  <a href="https://www.instagram.com/r_aerethium" target="_blank">
     <img src="https://img.shields.io/badge/INSTAGRAM-101010?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
