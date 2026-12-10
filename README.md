@@ -30,7 +30,7 @@ aerethium@arch ~ % whoami
 aerethium
 
 aerethium@arch ~ % cat ~/README.md
-uptime: 19 years, 8 months, 24 days, 8 hours, 2 minutes and 15 seconds
+uptime: 19 years, 8 months, 25 days, 11 hours, 37 minutes and 11 seconds
 languages: zsh, bash scripting, c
 tools and technologies: arch linux, docker, nvim, obsidian
 
